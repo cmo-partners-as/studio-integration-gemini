@@ -1,0 +1,16 @@
+{
+  "slug": "gemini",
+  "name": "Google Gemini API generateContent",
+  "category": "ai",
+  "summary": "Call Gemini with generateContent over plain REST: roles, system instruction, JSON mode and error handling. Node.js, no SDK.",
+  "usedIn": [
+    "NorTender"
+  ],
+  "language": "Node.js",
+  "needs": [
+    "GEMINI_API_KEY",
+    "GEMINI_MODEL",
+    "ACCESS_TOKEN"
+  ],
+  "deployable": true
+}

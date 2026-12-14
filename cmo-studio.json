@@ -1,0 +1,55 @@
+{
+  "name": "Google Gemini API generateContent",
+  "description": "Call Gemini with generateContent over plain REST: roles, system instruction, JSON mode and error handling. Node.js, no SDK.",
+  "runtime": "node",
+  "size": "small",
+  "database": false,
+  "mail": false,
+  "category": "AI agents",
+  "author": "mhemrwq7",
+  "env": [
+    {
+      "name": "GEMINI_API_KEY",
+      "description": "Your Gemini API key from https://aistudio.google.com (Get API key).",
+      "secret": true
+    },
+    {
+      "name": "GEMINI_MODEL",
+      "description": "Model id from https://aistudio.google.com/docs/models. Empty: gemini-3.6-flash.",
+      "secret": false
+    },
+    {
+      "name": "ACCESS_TOKEN",
+      "description": "Made for you at the deploy: a random token that protects POST /api/chat. Send it as Authorization: Bearer <token>. Keep it private.",
+      "secret": true,
+      "generate": true
+    },
+    {
+      "name": "SYSTEM_PROMPT",
+      "description": "Optional. Instructions sent with every request, e.g. You answer in one short paragraph.",
+      "secret": false
+    }
+  ],
+  "asks": [
+    "Set my Gemini key and deploy this",
+    "Switch GEMINI_MODEL to a newer model",
+    "Return answers as JSON"
+  ],
+  "seo": {
+    "audience_problem": "For developers who want Gemini behind their own endpoint without a Google SDK. A small Node.js service on the plain generateContent REST API with role mapping, system instruction, JSON mode and a protected endpoint.",
+    "use_cases": [
+      "Classify or screen many texts cheaply",
+      "Extract fields from messy text as JSON",
+      "Answer questions from a long document with a large context window",
+      "Put Gemini behind one protected endpoint for several apps"
+    ],
+    "search_phrases": [
+      "gemini api node example",
+      "gemini generatecontent rest",
+      "gemini api without sdk",
+      "gemini json mode example",
+      "google ai studio api key node"
+    ],
+    "limitations": "Text in, text out. No images, files, tools or streaming in this example."
+  }
+}
